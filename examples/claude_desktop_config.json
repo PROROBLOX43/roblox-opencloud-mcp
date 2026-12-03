@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "roblox-opencloud": {
+      "command": "roblox-opencloud-mcp",
+      "env": {
+        "ROBLOX_API_KEY": "paste-your-open-cloud-key-here",
+        "ROBLOX_UNIVERSE_ID": "1234567890",
+        "ROBLOX_PLACE_ID": "9876543210",
+        "ROBLOX_MCP_READ_ONLY": "1"
+      }
+    }
+  }
+}
